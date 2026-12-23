@@ -83,7 +83,7 @@ Client and staff names and contacts in the screenshots are hidden or replaced.
 | Supplier payment orders | typed by the accountant | **~40 per day** created and sent automatically |
 | Payment reconciliation | manual, up to 1 hour a day | automatic, reported before shipping |
 
-- Deal progression to the next AmoCRM pipeline stage grew by **37%** compared with the previous period.
+- Deal progression to the next AmoCRM pipeline stage grew by **24%** year over year and by **27%** compared with the three months before launch (store data). There was no control group, since the bot was rolled out to all managers at once. The year-over-year comparison removes seasonality, but part of the growth may come from advertising and prices.
 - The payment control service has caught **₽800k** of payment discrepancies before shipment.
 
 ## Architecture
